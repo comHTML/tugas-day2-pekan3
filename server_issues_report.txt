@@ -1,0 +1,15 @@
+___server.log___
+total "error" di server.log =142
+total "Failed" di server.log : 36
+total "Warning" di server.log : 75
+___access.log___
+total error di access.log : 142
+
+total "Failed" di access.log : 188
+
+total "warning" di access.log : 78
+___error.log___
+total "ERROR" di error.log : 142
+total "Failed" di error.log : 186
+total "warning" di error.log : 80
+
